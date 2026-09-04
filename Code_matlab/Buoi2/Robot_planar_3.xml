@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="09/03/26||15:36:50" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.1.0"/>
+<ModelUnits mass="kilogram" length="inch"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Robot_planar_#" uid="Robot_planar_#" version="127">
+<AssemblyFile name="Robot_planar_#.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Khau_3-1" uid="Khau_3-1" entityUid="Khau_3*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.21748050210365244 0.00045057341030638187 0.18290000000000009</Translation>
+</Transform>
+</Instance>
+<Instance name="Khau_2-1" uid="Khau_2-1" entityUid="Khau_2*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.14693999999999918 0.00044999999999925059 0.16310000000000008</Translation>
+</Transform>
+</Instance>
+<Instance name="Khau_Base-1" uid="Khau_Base-1" grounded="true" entityUid="Khau_Base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Khau_1-1" uid="Khau_1-1" entityUid="Khau_1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.078424846662959916 0.00022549330878958614 0.13904519185692588</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_Base-1</Uid>
+</InstancePath>
+<Position>0.078425000000000022 0.0002250000000000059 0.13305</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_1-1</Uid>
+</InstancePath>
+<Position>1.5333704010689342e-07 -4.9330878958142588e-07 -0.0094951918569258775</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_Base-1</Uid>
+</InstancePath>
+<Position>0.078425000000000022 0.0002250000000000059 0.13305</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_1-1</Uid>
+</InstancePath>
+<Position>1.5333704010689342e-07 -4.9330878958142588e-07 -0.0059951918569258744</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_1-1</Uid>
+</InstancePath>
+<Position>0.068515153337039267 0.00022450669120966521 0.018054808143074141</Position>
+<Axis>0 -1.3611948797495345e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_2-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0095000000000000084</Position>
+<Axis>0 -1.2085601301921268e-16 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_1-1</Uid>
+</InstancePath>
+<Position>0.068515153337039267 0.00022450669120966521 0.018054808143074141</Position>
+<Axis>0 -1.3611948797495345e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_2-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0060000000000000053</Position>
+<Axis>0 1.2085601301921268e-16 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_2-1</Uid>
+</InstancePath>
+<Position>0.070545460898514822 0 0.0050000000000000044</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Khau_3-1</Uid>
+</InstancePath>
+<Position>4.9587948615648081e-06 -5.7341030711144381e-07 0.0016468037431535409</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_2-1</Uid>
+</InstancePath>
+<Position>0.06754546089851482 0 0.01100000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Khau_3-1</Uid>
+</InstancePath>
+<Position>4.9587948615648081e-06 -5.7341030711144381e-07 -0.0088000000000000023</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Khau_1" uid="Khau_1*:*Default" version="139">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Khau_1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.044777933039550785</Mass>
+<CenterOfMass>0.024037929223819907 0.022681337943378087 0.01863108412878876</CenterOfMass>
+<Inertia>6.6466022342380479e-06 3.1322790526686222e-05 2.9195428048310539e-05 9.7633509677324607e-09 1.4391825883101439e-06 -7.2274666099798239e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Khau_1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="0.34999999999999998"/>
+<Diffuse r="1" g="1" b="1" a="0.34999999999999998"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="0.34999999999999998"/>
+<Emissive r="0" g="0" b="0" a="0.34999999999999998"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Khau_2" uid="Khau_2*:*Default" version="117">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Khau_2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.025692561949249938</Mass>
+<CenterOfMass>0.036742630226425231 0 0.0024677221381293165</CenterOfMass>
+<Inertia>2.8789652114222277e-06 3.3412148934153955e-05 3.576069873954662e-05 0 -1.7886232279410218e-07 0</Inertia>
+</MassProperties>
+<GeometryFile name="Khau_2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="0.34999999999999998"/>
+<Diffuse r="1" g="1" b="1" a="0.34999999999999998"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="0.34999999999999998"/>
+<Emissive r="0" g="0" b="0" a="0.34999999999999998"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Khau_3" uid="Khau_3*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Khau_3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011626319778395894</Mass>
+<CenterOfMass>-0.011509381008626113 0.0068294265896930145 0.0024570220359868525</CenterOfMass>
+<Inertia>7.9573320954153923e-07 6.1339889016684271e-06 6.8777195158025747e-06 0 -3.7951409682279981e-09 0</Inertia>
+</MassProperties>
+<GeometryFile name="Khau_3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="0.34999999999999998"/>
+<Diffuse r="1" g="1" b="1" a="0.34999999999999998"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="0.34999999999999998"/>
+<Emissive r="0" g="0" b="0" a="0.34999999999999998"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Khau_Base" uid="Khau_Base*:*Default" version="120">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Khau_Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.28692556490454257</Mass>
+<CenterOfMass>0.013164196807106952 3.0306685188050057e-05 0.042414418744648304</CenterOfMass>
+<Inertia>0.00085516172945894996 0.0013634116147689711 0.00099883485062299791 -5.6604660726990995e-07 -0.00025131340534123559 -4.9241806169983664e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Khau_Base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="0.34999999999999998"/>
+<Diffuse r="1" g="1" b="1" a="0.34999999999999998"/>
+<Specular r="0.69999999999999996" g="0.69999999999999996" b="0.69999999999999996" a="0.34999999999999998"/>
+<Emissive r="0" g="0" b="0" a="0.34999999999999998"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
